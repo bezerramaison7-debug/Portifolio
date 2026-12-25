@@ -18,6 +18,11 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+      # Fica neste job para que repetir só a publicação não envie o pacote duas vezes.
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: site
 
   publicar:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -26,16 +31,11 @@ jobs:
     permissions:
       pages: write
       id-token: write
-      contents: read
     concurrency:
       group: pages
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
       - id: deploy
         uses: actions/deploy-pages@v4
