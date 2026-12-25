@@ -1,0 +1,371 @@
+[
+  {
+    "id": "pim-vi",
+    "nome": "Prontuário e fila inteligente",
+    "tag": "EST",
+    "tamanho": "G",
+    "visibilidade": "publico",
+    "repo": "https://github.com/bezerramaison7-debug/pim-vi-sistema-prontuario-fila-inteligente",
+    "destaque": true,
+    "resumo": "Sistema de uma clínica fictícia: a recepção agenda, o consultório chama senhas e a sala de espera mostra as chamadas sem expor pacientes.",
+    "tecnologias": [
+      "Python",
+      "Flask",
+      "SQL",
+      "HTML e CSS"
+    ],
+    "imagens": [
+      {
+        "src": "midia/pim-vi/1.webp",
+        "alt": "Recepção com a agenda do dia e novo agendamento"
+      },
+      {
+        "src": "midia/pim-vi/2.webp",
+        "alt": "Consultório com a fila do profissional"
+      },
+      {
+        "src": "midia/pim-vi/3.webp",
+        "alt": "Indicadores da clínica por data"
+      },
+      {
+        "src": "midia/pim-vi/4.webp",
+        "alt": "Tela de acesso da equipe"
+      }
+    ]
+  },
+  {
+    "id": "locacontrol",
+    "nome": "LocaControl",
+    "tag": "IA",
+    "tamanho": "G",
+    "visibilidade": "privado",
+    "destaque": true,
+    "resumo": "Gestão de locação de equipamentos: orçamentos, contratos, renovações, devoluções, estoque e portal do cliente.",
+    "tecnologias": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "React",
+      "TypeScript"
+    ],
+    "imagens": [
+      {
+        "src": "midia/locacontrol/1.webp",
+        "alt": "Dashboard com contratos e itens locados"
+      },
+      {
+        "src": "midia/locacontrol/2.webp",
+        "alt": "Lista de contratos e situações"
+      },
+      {
+        "src": "midia/locacontrol/3.webp",
+        "alt": "Detalhe de um contrato"
+      },
+      {
+        "src": "midia/locacontrol/4.webp",
+        "alt": "Relatórios com filtros e exportação"
+      },
+      {
+        "src": "midia/locacontrol/5.webp",
+        "alt": "Portal do cliente"
+      }
+    ]
+  },
+  {
+    "id": "menufacil",
+    "nome": "MenuFácil",
+    "tag": "IA",
+    "tamanho": "M",
+    "visibilidade": "privado",
+    "resumo": "Cardápio digital que monta o pedido e o envia pelo WhatsApp do restaurante.",
+    "tecnologias": [
+      "JavaScript",
+      "HTML e CSS"
+    ],
+    "imagens": [
+      {
+        "src": "midia/menufacil/1.webp",
+        "alt": "Página inicial do cardápio"
+      },
+      {
+        "src": "midia/menufacil/2.webp",
+        "alt": "Itens na sacola com subtotal"
+      },
+      {
+        "src": "midia/menufacil/3.webp",
+        "alt": "Revisão do pedido"
+      }
+    ],
+    "video": "midia/menufacil/demo"
+  },
+  {
+    "id": "pim-vii",
+    "nome": "Trama Inclusiva",
+    "tag": "EST",
+    "tamanho": "G",
+    "visibilidade": "publico",
+    "repo": "https://github.com/bezerramaison7-debug/PIM_VII_Desenvolver-uma-proposta-de-solu-o-tecnol-gica-para-uma-empresa-privada",
+    "resumo": "Aplicativo de trilhas sobre diversidade e canal de relatos com protocolo, com API e painel de gestão.",
+    "tecnologias": [
+      "Flutter",
+      "C# e ASP.NET",
+      "SQL"
+    ],
+    "imagens": [
+      {
+        "src": "midia/pim-vii/1.webp",
+        "alt": "Painel com o histórico de triagem de um relato"
+      },
+      {
+        "src": "midia/pim-vii/2.webp",
+        "alt": "Painel de controle de acesso"
+      },
+      {
+        "src": "midia/pim-vii/3.webp",
+        "alt": "Aplicativo com trilhas e envio de relato"
+      }
+    ]
+  },
+  {
+    "id": "banco-de-dados",
+    "nome": "LojaVirtual em T-SQL",
+    "tag": "EST",
+    "tamanho": "M",
+    "visibilidade": "publico",
+    "repo": "https://github.com/bezerramaison7-debug/PROGRAMACAO-EM-BANCO-DE-DADOS",
+    "resumo": "Laboratório de SQL Server: procedures, triggers, transações concorrentes, planos de execução e segurança.",
+    "tecnologias": [
+      "SQL"
+    ],
+    "codigo": {
+      "arquivo": "05-transacoes.sql",
+      "texto": "CREATE OR ALTER PROCEDURE dbo.sp_ProcessarPagamento\n  @PedidoID int, @FormaPagamento varchar(30)\nAS\nBEGIN\n  SET XACT_ABORT ON;\n  BEGIN TRY\n    BEGIN TRANSACTION;\n    SELECT @Status=StatusPedido, @Valor=ValorTotal\n    FROM dbo.Pedidos WITH (UPDLOCK,HOLDLOCK)\n    WHERE PedidoID=@PedidoID;\n    -- trecho resumido: veja o arquivo no GitHub"
+    }
+  },
+  {
+    "id": "barber-studio",
+    "nome": "Barber Studio",
+    "tag": "IA",
+    "tamanho": "G",
+    "visibilidade": "privado",
+    "resumo": "Modelo de site para barbearias em dois planos, com SEO local, galeria e pedido de horário.",
+    "tecnologias": [
+      "React",
+      "TypeScript",
+      "HTML e CSS"
+    ],
+    "imagens": [
+      {
+        "src": "midia/barber-studio/1.webp",
+        "alt": "Página inicial"
+      },
+      {
+        "src": "midia/barber-studio/2.webp",
+        "alt": "Seção sobre o estúdio"
+      },
+      {
+        "src": "midia/barber-studio/3.webp",
+        "alt": "Tabela de serviços"
+      }
+    ],
+    "video": "midia/barber-studio/demo"
+  },
+  {
+    "id": "web-net",
+    "nome": "Portal de Tarefas",
+    "tag": "EST",
+    "tamanho": "M",
+    "visibilidade": "publico",
+    "repo": "https://github.com/bezerramaison7-debug/DESENVOLVIMENTO-WEB-COM-NET",
+    "resumo": "Aplicação web com telas MVC, API REST documentada e interface em React, com login e perfis de acesso.",
+    "tecnologias": [
+      "C# e ASP.NET",
+      "React",
+      "TypeScript"
+    ],
+    "imagens": [
+      {
+        "src": "midia/web-net/1.webp",
+        "alt": "Lista de tarefas com filtros em React"
+      },
+      {
+        "src": "midia/web-net/2.webp",
+        "alt": "Formulário de nova tarefa"
+      },
+      {
+        "src": "midia/web-net/3.webp",
+        "alt": "Lista de tarefas em MVC"
+      }
+    ]
+  },
+  {
+    "id": "vitrinezap",
+    "nome": "VitrineZap",
+    "tag": "IA",
+    "tamanho": "M",
+    "visibilidade": "privado",
+    "resumo": "Vitrine para pequenas lojas, com filtros, favoritos, escolha de tamanho e pedido pelo WhatsApp.",
+    "tecnologias": [
+      "JavaScript",
+      "HTML e CSS"
+    ],
+    "imagens": [
+      {
+        "src": "midia/vitrinezap/1.webp",
+        "alt": "Página inicial da loja de demonstração"
+      },
+      {
+        "src": "midia/vitrinezap/2.webp",
+        "alt": "Catálogo filtrado por vestidos"
+      },
+      {
+        "src": "midia/vitrinezap/3.webp",
+        "alt": "Detalhe de uma peça"
+      }
+    ],
+    "video": "midia/vitrinezap/demo"
+  },
+  {
+    "id": "pim-v",
+    "nome": "Conecta TI",
+    "tag": "EST",
+    "tamanho": "M",
+    "visibilidade": "publico",
+    "repo": "https://github.com/bezerramaison7-debug/pim-v-ambiente-virtual-eventos-academicos-inclusivos-ti",
+    "resumo": "Site de um evento acadêmico acessível, com inscrições, presença, certificados verificáveis e orientações em Libras.",
+    "tecnologias": [
+      "C# e ASP.NET",
+      "HTML e CSS"
+    ],
+    "imagens": [
+      {
+        "src": "midia/pim-v/1.webp",
+        "alt": "Página inicial do evento"
+      },
+      {
+        "src": "midia/pim-v/2.webp",
+        "alt": "Versões para tablet e celular"
+      }
+    ]
+  },
+  {
+    "id": "mobile",
+    "nome": "Laboratório Mobile",
+    "tag": "EST",
+    "tamanho": "M",
+    "visibilidade": "publico",
+    "repo": "https://github.com/bezerramaison7-debug/DESENVOLVIMENTO-MOBILE",
+    "resumo": "Oito práticas de desenvolvimento mobile em Android nativo e Flutter: login, menus, preferências e validação.",
+    "tecnologias": [
+      "Java Android",
+      "Flutter"
+    ],
+    "imagens": [
+      {
+        "src": "midia/mobile/1.webp",
+        "alt": "Telas de login, início e menu no Android"
+      },
+      {
+        "src": "midia/mobile/2.webp",
+        "alt": "Telas em Flutter e validação de campos"
+      }
+    ]
+  },
+  {
+    "id": "site-express",
+    "nome": "Site Express",
+    "tag": "IA",
+    "tamanho": "P",
+    "visibilidade": "privado",
+    "resumo": "Um só código que muda de marca, cores e serviços para três tipos de negócio.",
+    "tecnologias": [
+      "JavaScript",
+      "HTML e CSS"
+    ],
+    "imagens": [
+      {
+        "src": "midia/site-express/1.webp",
+        "alt": "Modelo de estética automotiva"
+      },
+      {
+        "src": "midia/site-express/2.webp",
+        "alt": "Modelo de estúdio de unhas"
+      },
+      {
+        "src": "midia/site-express/3.webp",
+        "alt": "Modelo de assistência técnica"
+      }
+    ],
+    "video": "midia/site-express/demo"
+  },
+  {
+    "id": "nota-em-dia",
+    "nome": "Nota em Dia",
+    "tag": "IA",
+    "tamanho": "M",
+    "visibilidade": "privado",
+    "resumo": "Painel local que confere lotes de notas de serviço em XML e aponta pendências do fechamento mensal.",
+    "tecnologias": [
+      "Python",
+      "JavaScript"
+    ],
+    "imagens": [
+      {
+        "src": "midia/nota-em-dia/1.webp",
+        "alt": "Lote de exemplo carregado"
+      },
+      {
+        "src": "midia/nota-em-dia/2.webp",
+        "alt": "Notas com pendências marcadas"
+      }
+    ],
+    "video": "midia/nota-em-dia/demo"
+  },
+  {
+    "id": "freecodecamp",
+    "nome": "Estudos do freeCodeCamp",
+    "tag": "EST",
+    "tamanho": "M",
+    "visibilidade": "publico",
+    "repo": "https://github.com/bezerramaison7-debug/EST-FREECODECAMP",
+    "resumo": "Exercícios de Python que escrevo durante o curso, cada um com anotações do que aprendi. Sete concluídos até agora.",
+    "tecnologias": [
+      "Python"
+    ],
+    "codigo": {
+      "arquivo": "APLICADOR DE DESCONTO.py",
+      "texto": "def apply_discount(price, discount):\n    if not isinstance(price, (int, float)):\n        return \"The price should be a number\"\n    elif not isinstance(discount, (int, float)):\n        return \"The discount should be a number\"\n    elif price <= 0:\n        return \"The price should be greater than 0\"\n    elif discount < 0 or discount > 100:\n        return \"The discount should be between 0 and 100\"\n    else:\n        discount_amount = price * (discount / 100)\n        return price - discount_amount"
+    }
+  },
+  {
+    "id": "patrimonio",
+    "nome": "Controle Patrimonial",
+    "tag": "IA",
+    "tamanho": "M",
+    "visibilidade": "privado",
+    "resumo": "Protótipo que acompanha bens, obras e locações, com alertas de prazo e custos.",
+    "tecnologias": [
+      "React",
+      "TypeScript"
+    ],
+    "imagens": [
+      {
+        "src": "midia/patrimonio/1.webp",
+        "alt": "Dashboard do patrimônio"
+      },
+      {
+        "src": "midia/patrimonio/2.webp",
+        "alt": "Cadastro de bens"
+      },
+      {
+        "src": "midia/patrimonio/3.webp",
+        "alt": "Locações e vencimentos"
+      },
+      {
+        "src": "midia/patrimonio/4.webp",
+        "alt": "Obras e responsáveis"
+      }
+    ],
+    "video": "midia/patrimonio/demo"
+  }
+]

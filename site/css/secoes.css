@@ -1,0 +1,125 @@
+/* Topo */
+.topo { position: sticky; top: 0; z-index: 5; background: var(--fundo); border-bottom: 1px solid var(--linha); }
+.topo nav { display: flex; justify-content: flex-end; gap: clamp(.9rem, 4vw, 2.25rem); max-width: 76rem; margin: auto; padding: 0 clamp(1rem, 4vw, 2.5rem); }
+.topo a { padding: .9rem 0; color: var(--texto); font: 600 clamp(.95rem, 3.6vw, 1.05rem) var(--titulo); text-decoration: none; }
+.topo a:hover { color: var(--dev); }
+
+/* Ficha */
+.ficha { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(17rem, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; min-height: 34rem; }
+h1 { font-size: clamp(3rem, 9vw, 6.75rem); font-weight: 700; line-height: .92; letter-spacing: -.025em; }
+.classe { margin-top: 1rem; color: var(--dev); font: 600 clamp(1.25rem, 2.6vw, 1.7rem) var(--titulo); }
+.resumo { max-width: 58ch; margin: 1rem 0 1.75rem; color: var(--texto-suave); }
+.ficha-status { display: grid; justify-items: center; gap: 1rem; }
+.hex-nivel { width: 13rem; }
+.hex-nivel > div { width: calc(100% - 26px); height: calc(100% - 30px); font-family: var(--titulo); }
+.hex-nivel span { font-size: 1.15rem; font-weight: 600; }
+.hex-nivel strong { font-size: 5.5rem; line-height: .95; }
+.xp { font-weight: 700; text-align: center; }
+.ficha dl { display: grid; gap: .1rem; width: 100%; padding-top: 1rem; border-top: 1px solid var(--linha); }
+.ficha dt { color: var(--texto-suave); font-size: .95rem; }
+.ficha dd + dt { margin-top: .6rem; }
+
+/* Árvore de habilidades */
+.arvore { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: 2.5rem; margin-top: 2rem; align-items: start; }
+.ramo { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; padding: .75rem 0; }
+.ramo h3 { padding-bottom: 1.8rem; }
+.trilha { position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(4, 1fr); }
+.no { position: relative; display: grid; justify-items: center; gap: .35rem; padding: .25rem 0; border: 0; background: none; }
+/* Linha que liga cada nó ao anterior */
+.no::before { content: ""; position: absolute; z-index: -1; top: 3.2rem; right: 50%; width: 100%; height: 3px; background: var(--linha); }
+.no:first-child::before { width: 50%; }
+.no .hex { position: relative; width: 5.4rem; font: 700 1.25rem var(--titulo); }
+.no-nome { font-size: .98rem; line-height: 1.2; }
+.no:hover .hex > span { background: var(--painel-alto); }
+.no[aria-pressed="true"] { --cor-anel: var(--hib); }
+.no[aria-pressed="true"] .hex > span { background: var(--painel-alto); }
+.no[aria-pressed="true"] .no-nome { color: var(--hib); font-weight: 700; }
+.bloqueado .hex > span, .bloqueado .no-nome { color: var(--texto-suave); }
+.detalhe { position: sticky; top: 5rem; display: grid; gap: 1rem; min-height: 24rem; align-content: start; padding: 1.5rem; background: var(--painel); clip-path: var(--chanfro); }
+.detalhe-numero { color: var(--texto-suave); }
+.detalhe-numero strong { color: var(--hib); font: 700 2.6rem/1 var(--titulo); margin-right: .35rem; }
+.detalhe li { display: grid; grid-template-columns: 1fr auto 3rem; gap: .6rem; align-items: center; padding: .45rem 0; border-top: 1px solid var(--linha); font-size: .98rem; line-height: 1.25; }
+.detalhe b { text-align: right; }
+.detalhe .botao { justify-self: start; }
+
+/* Projetos */
+.filtros { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-top: 1.5rem; }
+.grupo { display: flex; flex-wrap: wrap; gap: .4rem; }
+.filtro { --cor: var(--texto); min-height: 2.75rem; padding: .3rem .95rem; border: 1px solid var(--linha); background: none; }
+.filtro:hover { border-color: var(--cor); }
+.filtro[aria-pressed="true"], .ativo-habilidade { border-color: var(--cor); background: var(--cor); color: #12162a; font-weight: 700; }
+.ativo-habilidade { --cor: var(--hib); }
+.contagem { margin: 1rem 0; color: var(--texto-suave); }
+.lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 1.75rem; }
+.cartao { display: flex; flex-direction: column; }
+.cartao.destaque { grid-column: 1 / -1; display: grid; grid-template-columns: 1.65fr 1fr; gap: 2rem; align-items: center; }
+.moldura { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; padding: 0; border: 0; overflow: hidden; background: var(--painel); clip-path: var(--chanfro); }
+.moldura img, .moldura video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left top; }
+.moldura:focus-visible { outline: 0; }
+.moldura:focus-visible::after { content: ""; position: absolute; inset: 0; border: 4px solid var(--hib); }
+.tem-video { position: absolute; z-index: 1; left: 0; bottom: 0; padding: .3rem .8rem .3rem 1.2rem; background: var(--fundo); font-size: .9rem; font-weight: 700; }
+.codigo { height: 100%; padding: 1.1rem; overflow: hidden; background: var(--painel); color: #cfd5f5; font: .82rem/1.6 ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; text-align: left; }
+.cartao-texto { display: flex; flex-direction: column; flex: 1; gap: .6rem; padding-top: 1rem; }
+.destaque .cartao-texto { padding: 0; }
+.destaque h3 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.cartao-topo { display: flex; justify-content: space-between; align-items: center; }
+.ganho { font: 600 1rem var(--titulo); color: var(--dev); }
+.cartao p { color: var(--texto-suave); }
+.tecs { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .95rem; font-weight: 700; }
+.cartao .acoes { margin-top: auto; }
+.privado { color: var(--texto-suave); }
+.vazio { grid-column: 1 / -1; padding: 3rem 0; }
+.vazio .link { display: inline; }
+
+/* Conquistas */
+.conquistas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem; }
+.conquistas li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 1rem; color: var(--texto-suave); }
+.conquistas .liberada h3 { color: var(--texto); }
+.medalha { display: grid; place-items: center; width: 3.4rem; height: 3.8rem; background: var(--painel-alto); clip-path: var(--hexagono); color: #12162a; font: 700 1.6rem var(--titulo); }
+.liberada .medalha { background: var(--hib); }
+.progresso { font-weight: 700; }
+.liberada .progresso { color: var(--hib); }
+
+/* Contato */
+.contato { display: grid; gap: 1.25rem; padding-bottom: 6rem !important; }
+.contato > p { max-width: 60ch; color: var(--texto-suave); }
+
+/* Janela de prévia */
+.previa { width: min(64rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 1.5rem); padding: clamp(1rem, 3vw, 1.75rem); border: 1px solid var(--linha); background: var(--painel); color: var(--texto); }
+.previa::backdrop { background: rgb(10 12 24 / .82); }
+.previa[open] { display: grid; gap: .9rem; grid-template-columns: minmax(0, 1fr); }
+.previa-topo { display: flex; align-items: center; gap: 1rem; }
+.previa-topo h2 { font-size: clamp(1.35rem, 4vw, 1.9rem); }
+.fechar { flex: none; width: 2.75rem; height: 2.75rem; margin-left: auto; border: 0; background: var(--painel-alto); font-size: 1.2rem; }
+.palco { display: grid; place-items: center; height: min(46dvh, 36rem); background: var(--fundo); }
+.palco img, .palco video { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+.palco .codigo { width: 100%; overflow: auto; background: none; font-size: .95rem; }
+.palco { grid-template-rows: minmax(0, 1fr); }
+.legenda, .autoria { color: var(--texto-suave); font-size: .98rem; }
+.miniaturas { display: flex; gap: .5rem; overflow-x: auto; padding: 4px; }
+.miniaturas button { flex: none; width: 6.5rem; height: 4.1rem; padding: 0; border: 2px solid transparent; background: var(--painel-alto); overflow: hidden; }
+.miniaturas img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.miniaturas [aria-current="true"] { border-color: var(--hib); }
+
+@media (max-width: 60rem) {
+  .ficha, .arvore { grid-template-columns: minmax(0, 1fr); }
+  .ficha-status { grid-template-columns: auto 1fr; justify-items: start; align-items: center; }
+  .ficha dl { grid-column: 1 / -1; }
+  .hex-nivel { width: 8.5rem; }
+  .hex-nivel strong { font-size: 3.2rem; }
+  .xp { text-align: left; }
+  .detalhe { position: static; min-height: 0; }
+  .lista, .conquistas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  .topo nav { justify-content: space-between; gap: .5rem; }
+  .ramo { grid-template-columns: 1fr; gap: .5rem; }
+  .ramo h3 { padding: 0; }
+  .no .hex { width: 4.4rem; font-size: 1.05rem; }
+  .no::before { top: 2.6rem; }
+  .no:first-child::before { display: none; }
+  .no-nome { font-size: .88rem; }
+  .lista, .conquistas, .cartao.destaque { grid-template-columns: minmax(0, 1fr); }
+  .cartao.destaque { gap: 1rem; }
+  .palco { height: auto; aspect-ratio: 16 / 11; }
+}

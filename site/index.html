@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Bezerra, desenvolvedor backend em formação</title>
+  <meta name="description" content="Portfólio de Maison Bezerra: projetos, habilidades e o progresso real em cada tecnologia.">
+  <meta name="theme-color" content="#171a2b">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Maison Bezerra, desenvolvedor backend em formação">
+  <meta property="og:description" content="Projetos, habilidades e o progresso real em cada tecnologia.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/secoes.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <nav aria-label="Principal">
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#conquistas">Conquistas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <noscript><p class="aviso">Ative o JavaScript para ver os projetos ou visite <a href="https://github.com/bezerramaison7-debug">meu GitHub</a>.</p></noscript>
+    <section id="ficha" class="ficha"></section>
+
+    <section id="habilidades" aria-labelledby="t-habilidades">
+      <h2 id="t-habilidades">Habilidades</h2>
+      <p class="intro" id="regra-xp"></p>
+      <div class="arvore">
+        <div id="ramos"></div>
+        <aside id="detalhe" class="detalhe" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <section id="projetos" aria-labelledby="t-projetos">
+      <h2 id="t-projetos">Projetos</h2>
+      <div id="filtros" class="filtros"></div>
+      <p id="contagem" class="contagem" role="status"></p>
+      <div id="lista" class="lista"></div>
+    </section>
+
+    <section id="conquistas" aria-labelledby="t-conquistas">
+      <h2 id="t-conquistas">Conquistas</h2>
+      <ul id="lista-conquistas" class="conquistas"></ul>
+    </section>
+
+    <section id="contato" class="contato" aria-labelledby="t-contato"></section>
+  </main>
+
+  <dialog id="previa" class="previa" aria-labelledby="previa-titulo"></dialog>
+</body>
+</html>

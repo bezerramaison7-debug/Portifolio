@@ -1,0 +1,13 @@
+{
+  "nome": "Maison Bezerra",
+  "classe": "Aprendiz de backend",
+  "resumo": "Estudo Análise e Desenvolvimento de Sistemas (UNIP) e Engenharia de Software (UNIASSELVI) em Araraquara, SP. Uso IA como ferramenta e digo, em cada projeto, o que foi feito por ela e o que foi feito por mim.",
+  "objetivo": "Vaga de estágio ou júnior em backend",
+  "estudando": "Fundamentos de Python, bancos de dados e APIs REST",
+  "links": {
+    "email": "bezerramaison7@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/maison-bezerra-devip",
+    "github": "https://github.com/bezerramaison7-debug",
+    "blog": "https://github.com/bezerramaison7-debug/A-JORNADA-DE-UM-DEV-PERDIDO"
+  }
+}

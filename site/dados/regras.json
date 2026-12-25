@@ -1,0 +1,12 @@
+{
+  "xpPorTamanho": { "P": 100, "M": 200, "G": 400 },
+  "pesoPorTag": { "DEV": 1, "HIB": 0.7, "EST": 0.5, "IA": 0.25 },
+  "metaPorHabilidade": 800,
+  "xpPorNivel": 300,
+  "tags": {
+    "DEV": { "nome": "Autoral", "descricao": "Código escrito por mim." },
+    "HIB": { "nome": "Híbrido", "descricao": "Eu programei, com ajuda de IA em partes específicas." },
+    "EST": { "nome": "Estudo", "descricao": "Exercícios, aulas e trabalhos de faculdade." },
+    "IA": { "nome": "Feito por IA", "descricao": "Eu defini a ideia e os requisitos. A IA arquitetou e programou." }
+  }
+}

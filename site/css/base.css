@@ -1,0 +1,70 @@
+@font-face { font-family: "Chakra Petch"; font-weight: 600; font-display: swap; src: url("../fontes/chakra-petch-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Chakra Petch"; font-weight: 700; font-display: swap; src: url("../fontes/chakra-petch-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url("../fontes/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url("../fontes/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); }
+
+/* Mude o visual do site inteiro por aqui. */
+:root {
+  --fundo: #171a2b;
+  --painel: #20253d;
+  --painel-alto: #2a3052;
+  --linha: #3d4570;
+  --texto: #eceefa;
+  --texto-suave: #b0b6d8;
+
+  /* Cores das tags de autoria, as mesmas do README do perfil */
+  --dev: #2fc795;
+  --ia: #a59ef7;
+  --hib: #f2aa3c;
+  --est: #62aef2;
+
+  --titulo: "Chakra Petch", sans-serif;
+  --corpo: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --hexagono: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  --chanfro: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+}
+
+* { box-sizing: border-box; }
+html { background: var(--fundo); color: var(--texto); color-scheme: dark; scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; font: 1.0625rem/1.6 var(--corpo); }
+h1, h2, h3, p, ul, dl, dd, pre { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--titulo); line-height: 1.1; text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 700; }
+h3 { font-size: 1.3rem; font-weight: 600; }
+a { color: var(--dev); text-underline-offset: .2em; }
+img, video { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--hib); outline-offset: 3px; }
+
+main > section { max-width: 76rem; margin-inline: auto; padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 4vw, 2.5rem) 0; }
+.intro { max-width: 65ch; margin-top: .75rem; color: var(--texto-suave); }
+.aviso { max-width: 40rem; margin: 20vh auto; padding: 1rem; }
+.pular { position: absolute; left: -999px; z-index: 10; padding: .75rem 1rem; background: var(--dev); color: var(--fundo); }
+.pular:focus { left: 1rem; top: 1rem; }
+
+.acoes { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+.botao { display: inline-flex; align-items: center; min-height: 2.9rem; padding: .5rem 1.3rem; border: 0; background: var(--dev); color: #0f1a24; font: 600 1.05rem var(--titulo); text-decoration: none; clip-path: var(--chanfro); }
+.botao:hover { background: #55dcb0; }
+.botao.secundario { background: var(--painel-alto); color: var(--texto); }
+.botao.secundario:hover { background: var(--linha); }
+.botao:focus-visible { outline: 0; box-shadow: inset 0 0 0 3px var(--hib); }
+.link { min-height: 2.75rem; display: inline-flex; align-items: center; padding: 0; border: 0; background: none; color: var(--dev); text-decoration: underline; text-underline-offset: .2em; }
+.link:hover { color: var(--texto); }
+
+.selo { --cor: var(--est); display: inline-block; padding: .1rem .55rem; background: var(--cor); color: #12162a; font-size: .85rem; font-weight: 700; white-space: nowrap; }
+.selo-DEV { --cor: var(--dev); }
+.selo-IA { --cor: var(--ia); }
+.selo-HIB { --cor: var(--hib); }
+.selo-EST { --cor: var(--est); }
+
+/* Hexágono com anel de progresso. O valor chega em --alvo (0 a 100). */
+@property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
+.hex { --p: var(--alvo); display: grid; place-items: center; aspect-ratio: .88; clip-path: var(--hexagono); background: conic-gradient(var(--cor-anel, var(--dev)) calc(var(--p) * 1%), var(--linha) 0); animation: encher 1.1s cubic-bezier(.2, .7, .2, 1); }
+.hex > * { display: grid; place-content: center; width: calc(100% - 14px); height: calc(100% - 16px); background: var(--painel); clip-path: var(--hexagono); text-align: center; }
+@keyframes encher { from { --p: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

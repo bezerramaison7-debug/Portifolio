@@ -1,0 +1,8 @@
+[
+  { "nome": "Primeira API", "descricao": "Usar um framework de API em um projeto", "regra": { "tipo": "tecnologias", "valores": ["FastAPI", "Flask", "C# e ASP.NET"], "alvo": 1 } },
+  { "nome": "Trilogia PIM", "descricao": "Entregar três Projetos Integrados Multidisciplinares", "regra": { "tipo": "projetos", "valores": ["pim-v", "pim-vi", "pim-vii"], "alvo": 3 } },
+  { "nome": "Poliglota", "descricao": "Ter XP em dez tecnologias", "regra": { "tipo": "variedade", "alvo": 10 } },
+  { "nome": "Metade do caminho", "descricao": "Chegar a 50% em uma habilidade", "regra": { "tipo": "porcentagem", "alvo": 50 } },
+  { "nome": "Domínio", "descricao": "Chegar a 100% em uma habilidade", "regra": { "tipo": "porcentagem", "alvo": 100 } },
+  { "nome": "Voo solo", "descricao": "Publicar o primeiro projeto autoral, com a tag DEV", "regra": { "tipo": "tag", "valor": "DEV", "alvo": 1 } }
+]

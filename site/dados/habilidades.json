@@ -1,0 +1,6 @@
+[
+  { "ramo": "Backend", "habilidades": ["Python", "C# e ASP.NET", "Flask", "FastAPI"] },
+  { "ramo": "Dados", "habilidades": ["SQL", "Power BI"] },
+  { "ramo": "Front-end", "habilidades": ["HTML e CSS", "React", "JavaScript", "TypeScript"] },
+  { "ramo": "Mobile", "habilidades": ["Flutter", "Java Android"] }
+]
